@@ -380,7 +380,7 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .tray p { font-size: 14.5px; color: var(--text-muted); }
 
 /* 12 ── TRUST ────────────────────────────────────────────── */
-.trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .trust-item {
   background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius-md);
   padding: 32px 24px; box-shadow: var(--shadow-soft);
