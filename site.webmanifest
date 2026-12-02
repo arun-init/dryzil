@@ -1,11 +1,11 @@
 {
   "name": "Dryzil",
   "short_name": "Dryzil",
-  "description": "Concentrated dried fruit, vegetables and herbs with no added sugar, oil or preservatives.",
+  "description": "Garlic and onion powder and custom-branded packaging for restaurants, cafés, bakeries and sweet shops.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FCF6EC",
-  "theme_color": "#FCF6EC",
+  "background_color": "#0F2A22",
+  "theme_color": "#0F2A22",
   "icons": [
     { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
     { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
